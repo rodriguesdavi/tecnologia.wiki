@@ -10,5 +10,5 @@ Vimeo: https://vimeo.com/219206551 <br/>
 Tumblr: https://rodriguesdavi11.tumblr.com/ <br/>
 Flickr: https://www.flickr.com/photos/151046563@N04/34792500971/in/dateposted-public/ <br/>
 Instagram: https://www.instagram.com/contatodavirodrigues10/ <br/>
-About.me:  <br/>
+About.me:  https://about.me/davirodrigues/<br/>
 Twitter: https://twitter.com/rodriguesdavi38 <br/>
